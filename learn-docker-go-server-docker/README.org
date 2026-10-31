@@ -1,0 +1,19 @@
+Plugging in a Dockerfile for running the goserver
+
+* Building the go binary for the Linux architecture
+
+#+BEGIN_SRC sh
+GOOS=linux GOARCH=amd64 go build
+#+END_SRC
+
+* Build docker image
+
+#+BEGIN_SRC sh
+docker build . -t goserver:latest
+#+END_SRC
+
+* Running the docker container
+
+#+BEGIN_SRC sh
+docker run -p 8391:8391 goserver
+#+END_SRC

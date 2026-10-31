@@ -1,0 +1,8 @@
+Manually created the binary and launched the server from the command line.
+
+* Building the go binary for the Linux architecture
+
+#+BEGIN_SRC sh
+GOOS=linux GOARCH=amd64 go build
+#+END_SRC
+
